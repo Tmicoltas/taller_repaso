@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Planta Solar Norte",
+    "location": "Buga, Valle",
+    "capacity": 500,
+    "status": "Activo",
+    "description": "Instalación industrial de alta eficiencia con 1500 paneles monocristalinos."
+  },
+  {
+    "id": 2,
+    "name": "Residencial El Lago",
+    "location": "Cali, Valle",
+    "capacity": 15,
+    "status": "Mantenimiento",
+    "description": "Limpieza de inversores y revisión de cableado estructural en tejado."
+  },
+  {
+    "id": 3,
+    "name": "Centro Comercial Arboleda",
+    "location": "Pereira, Risaralda",
+    "capacity": 120,
+    "status": "Activo",
+    "description": "Sistema de autoconsumo para zonas comunes y parqueaderos."
+  },
+  {
+    "id": 4,
+    "name": "Granja Solar Palmira",
+    "location": "Palmira, Valle",
+    "capacity": 850,
+    "status": "Pendiente",
+    "description": "Proyecto en fase de montaje de estructuras y soportes de suelo."
+  },
+  {
+    "id": 5,
+    "name": "Hotel del Mar",
+    "location": "Santa Marta, Magdalena",
+    "capacity": 45,
+    "status": "Activo",
+    "description": "Instalación híbrida con almacenamiento en baterías para respaldo nocturno."
+  },
+  {
+    "id": 6,
+    "name": "Campus Universitario Univalle",
+    "location": "Cali, Valle",
+    "capacity": 200,
+    "status": "Activo",
+    "description": "Laboratorio vivo de energía solar para la facultad de ingeniería."
+  },
+  {
+    "id": 7,
+    "name": "Condominio Pance",
+    "location": "Cali, Valle",
+    "capacity": 8,
+    "status": "Mantenimiento",
+    "description": "Actualización de microinversores y optimización de sombreado."
+  },
+  {
+    "id": 8,
+    "name": "Fábrica de Textiles",
+    "location": "Medellín, Antioquia",
+    "capacity": 350,
+    "status": "Pendiente",
+    "description": "Esperando conexión a la red por parte del operador local."
+  },
+  {
+    "id": 9,
+    "name": "Hospital Regional",
+    "location": "Pasto, Nariño",
+    "capacity": 60,
+    "status": "Activo",
+    "description": "Sistema de emergencia para áreas críticas y climatización."
+  },
+  {
+    "id": 10,
+    "name": "Supermercado Mercatodo",
+    "location": "Armenia, Quindío",
+    "capacity": 90,
+    "status": "Activo",
+    "description": "Reducción de huella de carbono mediante 280 paneles bifaciales."
+  },
+  {
+    "id": 11,
+    "name": "Agrícola Los Llanos",
+    "location": "Villavicencio, Meta",
+    "capacity": 110,
+    "status": "Mantenimiento",
+    "description": "Reparación de trackers (seguidores solares) por daños climáticos."
+  },
+  {
+    "id": 12,
+    "name": "Edificio Corporativo Sky",
+    "location": "Bogotá, D.C.",
+    "capacity": 30,
+    "status": "Activo",
+    "description": "Paneles integrados en fachada (BIPV) para diseño arquitectónico sostenible."
+  },
+  {
+    "id": 13,
+    "name": "Parqueaderos Públicos",
+    "location": "Manizales, Caldas",
+    "capacity": 25,
+    "status": "Pendiente",
+    "description": "Instalación de pérgolas solares para carga de vehículos eléctricos."
+  },
+  {
+    "id": 14,
+    "name": "Zona Franca Occidente",
+    "location": "Mosquera, Cundinamarca",
+    "capacity": 1200,
+    "status": "Activo",
+    "description": "El proyecto más grande de la zona con inyección directa a media tensión."
+  },
+  {
+    "id": 15,
+    "name": "Institución Educativa Rural",
+    "location": "Buenaventura, Valle",
+    "capacity": 12,
+    "status": "Activo",
+    "description": "Sistema off-grid para garantizar conectividad en zona remota."
+  },
+  {
+    "id": 16,
+    "name": "Almacén de Cadena",
+    "location": "Popayán, Cauca",
+    "capacity": 75,
+    "status": "Mantenimiento",
+    "description": "Revisión preventiva anual de protecciones de corriente continua."
+  },
+  {
+    "id": 17,
+    "name": "Club Campestre",
+    "location": "Jamundí, Valle",
+    "capacity": 40,
+    "status": "Activo",
+    "description": "Climatización de piscinas mediante colectores térmicos e híbridos."
+  },
+  {
+    "id": 18,
+    "name": "Planta de Tratamiento de Aguas",
+    "location": "Yumbo, Valle",
+    "capacity": 180,
+    "status": "Pendiente",
+    "description": "Fase final de cableado de strings y monitoreo remoto."
+  },
+  {
+    "id": 19,
+    "name": "Bodega Logística Sur",
+    "location": "Guarne, Antioquia",
+    "capacity": 400,
+    "status": "Activo",
+    "description": "Aprovechamiento de 2500m2 de techado industrial."
+  },
+  {
+    "id": 20,
+    "name": "Centro de Datos Tech",
+    "location": "Chia, Cundinamarca",
+    "capacity": 150,
+    "status": "Activo",
+    "description": "Suministro complementario para servidores con alta redundancia."
+  },
+  {
+    "id": 21,
+    "name": "Centro Logístico Pacífico",
+    "location": "Cali, Valle",
+    "capacity": 260,
+    "status": "Activo",
+    "description": "Cubierta solar para alimentar bodegas refrigeradas y muelles de carga."
+  },
+  {
+    "id": 22,
+    "name": "Urbanización Las Palmas",
+    "location": "Neiva, Huila",
+    "capacity": 18,
+    "status": "Pendiente",
+    "description": "Proyecto residencial pendiente de certificación RETIE."
+  },
+  {
+    "id": 23,
+    "name": "Molino San Jorge",
+    "location": "Espinal, Tolima",
+    "capacity": 95,
+    "status": "Mantenimiento",
+    "description": "Cambio de fusibles y revisión de producción en horas pico."
+  },
+  {
+    "id": 24,
+    "name": "Terminal de Transporte",
+    "location": "Ibagué, Tolima",
+    "capacity": 140,
+    "status": "Activo",
+    "description": "Sistema para zonas de espera, iluminación exterior y oficinas administrativas."
+  },
+  {
+    "id": 25,
+    "name": "Finca Cafetera Aurora",
+    "location": "Salento, Quindío",
+    "capacity": 22,
+    "status": "Activo",
+    "description": "Instalación para secado de café, bombeo de agua y vivienda principal."
+  },
+  {
+    "id": 26,
+    "name": "Clínica San Rafael",
+    "location": "Cartago, Valle",
+    "capacity": 55,
+    "status": "Mantenimiento",
+    "description": "Inspección de baterías y ajuste del sistema de respaldo para urgencias."
+  },
+  {
+    "id": 27,
+    "name": "Parque Industrial Oriente",
+    "location": "Rionegro, Antioquia",
+    "capacity": 620,
+    "status": "Pendiente",
+    "description": "Instalación en espera de transformador para conexión a media tensión."
+  },
+  {
+    "id": 28,
+    "name": "Biblioteca Municipal",
+    "location": "Tuluá, Valle",
+    "capacity": 28,
+    "status": "Activo",
+    "description": "Sistema de autoconsumo para salas de lectura y equipos de cómputo."
+  },
+  {
+    "id": 29,
+    "name": "Estación de Bombeo Rural",
+    "location": "Candelaria, Valle",
+    "capacity": 35,
+    "status": "Pendiente",
+    "description": "Proyecto para alimentar bombas de riego con monitoreo remoto."
+  },
+  {
+    "id": 30,
+    "name": "Teatro Municipal",
+    "location": "Bucaramanga, Santander",
+    "capacity": 42,
+    "status": "Activo",
+    "description": "Paneles en cubierta para operación de iluminación, sonido y climatización."
+  }
+]
